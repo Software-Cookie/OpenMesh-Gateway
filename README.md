@@ -1,18 +1,27 @@
-# OpenMesh Gateway
+<div align="center">
+
+<img src=".github/assets/banner.svg" alt="OpenMesh Gateway: a multi-tenant API gateway and traffic control plane" width="100%">
+
+<br>
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Software-Cookie/OpenMesh-Gateway/ci.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white)](https://github.com/Software-Cookie/OpenMesh-Gateway/actions/workflows/ci.yml)
+![Java 21](https://img.shields.io/badge/Java_21-0b1f3a?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Cloud Gateway](https://img.shields.io/badge/Spring_Cloud_Gateway-0b1f3a?style=for-the-badge&logo=spring&logoColor=6DB33F)
+![Redis 7](https://img.shields.io/badge/Redis_7-0b1f3a?style=for-the-badge&logo=redis&logoColor=FF4438)
+![React 18](https://img.shields.io/badge/React_18-0b1f3a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0b1f3a?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
+
+**[Features](#features) · [Architecture](#architecture) · [Quick start](#quick-start) · [Try it](#try-it) · [API](#api) · [Deploy](#deployment)**
+
+</div>
+
+<br>
 
 **A cloud-native, multi-tenant API gateway and traffic control plane, built on Spring Cloud Gateway, Netty and Redis.**
 
 OpenMesh Gateway sits in front of your microservices and does what AWS API Gateway, Kong or an Envoy control plane do:
 it authenticates every request, enforces per-tenant rate limits shared across a cluster, protects downstream services
 with circuit breakers, reloads routes at runtime without restarts, and meters usage per tenant for billing.
-
-![Java 21](https://img.shields.io/badge/Java-21-0B1F3A)
-![Spring Boot 3.3](https://img.shields.io/badge/Spring%20Boot-3.3-2563EB)
-![Spring Cloud Gateway](https://img.shields.io/badge/Spring%20Cloud%20Gateway-4.1-2563EB)
-![Redis 7](https://img.shields.io/badge/Redis-7-0B1F3A)
-![React 18](https://img.shields.io/badge/React-18%20%2B%20TypeScript-2563EB)
-![Tests](https://img.shields.io/badge/tests-56%20passing-2563EB)
-![Coverage](https://img.shields.io/badge/line%20coverage-85%25-0B1F3A)
 
 ![Admin console](docs/images/console-overview.png)
 
@@ -69,6 +78,11 @@ flowchart LR
 ## Quick start
 
 **Requirements:** Docker (for the full stack) or Java 21 + Maven + a local Redis.
+
+```bash
+git clone https://github.com/Software-Cookie/OpenMesh-Gateway.git
+cd OpenMesh-Gateway
+```
 
 ```bash
 # Full demo stack: gateway, Redis, 2 mock services, Prometheus, Grafana
@@ -241,3 +255,10 @@ Java 21 · Spring Boot 3.3 · Spring Cloud Gateway 4.1 (Netty, Project Reactor) 
 Nimbus JOSE + JWT · Redis 7 (Lettuce, Lua, Pub/Sub) · Resilience4j · Micrometer + Prometheus · Grafana ·
 JUnit 5, Mockito, Reactor Test, Testcontainers, MockWebServer, JaCoCo · Docker · Kubernetes · GitHub Actions ·
 React 18 · TypeScript · Vite · Tailwind CSS · TanStack Query · React Router · Vitest + Testing Library.
+
+
+<div align="center">
+<br>
+<img src=".github/assets/footer.svg" width="100%" alt="">
+<sub>Built by <a href="https://github.com/Software-Cookie">Sivaprasad Pearlapaati</a> · <a href="https://sivaprasad.live">sivaprasad.live</a></sub>
+</div>
